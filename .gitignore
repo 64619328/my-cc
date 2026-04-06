@@ -1,0 +1,28 @@
+# --- 系统垃圾 ---
+.DS_Store
+Thumbs.db
+
+# --- 依赖库 ---
+node_modules/
+dist/
+out/
+
+# --- 隐私与密钥 (非常重要！) ---
+.env
+*.pem
+credentials.json
+
+# --- Claude Code 相关缓存 ---
+# 如果你不希望把 AI 的临时记忆传到 GitHub，就取消下面两行的注释
+#.claude/agent-memory/
+#.claude/sessions/
+
+# --- 日志文件 ---
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# --- 编辑器配置 ---
+.vscode/
+.idea/

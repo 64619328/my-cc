@@ -1,0 +1,187 @@
+{
+  "id": "2026-04-03-193844",
+  "generated_at": "2026-04-03T11:38:44.142207Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-shu",
+      "title": "项目概述",
+      "file": "1-xiang-mu-gai-shu.md",
+      "section": "快速入门",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-kai-shi",
+      "title": "快速开始",
+      "file": "2-kuai-su-kai-shi.md",
+      "section": "快速入门",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-he-xin-gai-nian",
+      "title": "核心概念",
+      "file": "3-he-xin-gai-nian.md",
+      "section": "快速入门",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-jia-gou-she-ji",
+      "title": "架构设计",
+      "file": "4-jia-gou-she-ji.md",
+      "section": "快速入门",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "5-ming-ling-xing-ru-kou-yu-ming-ling-xi-tong",
+      "title": "命令行入口与命令系统",
+      "file": "5-ming-ling-xing-ru-kou-yu-ming-ling-xi-tong.md",
+      "section": "深度探索",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "6-ming-ling-chu-li-qi",
+      "title": "命令处理器",
+      "file": "6-ming-ling-chu-li-qi.md",
+      "section": "深度探索",
+      "group": "命令系统",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-ming-ling-chuan-shu-ceng",
+      "title": "命令传输层",
+      "file": "7-ming-ling-chuan-shu-ceng.md",
+      "section": "深度探索",
+      "group": "命令系统",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "8-gong-ju-xi-tong",
+      "title": "工具系统",
+      "file": "8-gong-ju-xi-tong.md",
+      "section": "深度探索",
+      "level": "Advanced"
+    },
+    {
+      "slug": "9-wen-jian-cao-zuo-gong-ju",
+      "title": "文件操作工具",
+      "file": "9-wen-jian-cao-zuo-gong-ju.md",
+      "section": "深度探索",
+      "group": "工具系统",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-shellzhi-xing-gong-ju",
+      "title": "Shell执行工具",
+      "file": "10-shellzhi-xing-gong-ju.md",
+      "section": "深度探索",
+      "group": "工具系统",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "11-gong-ju-bian-pai-yu-zhi-xing",
+      "title": "工具编排与执行",
+      "file": "11-gong-ju-bian-pai-yu-zhi-xing.md",
+      "section": "深度探索",
+      "group": "工具系统",
+      "level": "Advanced"
+    },
+    {
+      "slug": "12-zhi-neng-ti-yu-ren-wu-xi-tong",
+      "title": "智能体与任务系统",
+      "file": "12-zhi-neng-ti-yu-ren-wu-xi-tong.md",
+      "section": "深度探索",
+      "level": "Advanced"
+    },
+    {
+      "slug": "13-ben-di-zhi-neng-ti-ren-wu",
+      "title": "本地智能体任务",
+      "file": "13-ben-di-zhi-neng-ti-ren-wu.md",
+      "section": "深度探索",
+      "group": "智能体系统",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-yuan-cheng-zhi-neng-ti-ren-wu",
+      "title": "远程智能体任务",
+      "file": "14-yuan-cheng-zhi-neng-ti-ren-wu.md",
+      "section": "深度探索",
+      "group": "智能体系统",
+      "level": "Advanced"
+    },
+    {
+      "slug": "15-zhi-neng-ti-tong-xin-yu-quan-xian",
+      "title": "智能体通信与权限",
+      "file": "15-zhi-neng-ti-tong-xin-yu-quan-xian.md",
+      "section": "深度探索",
+      "group": "智能体系统",
+      "level": "Advanced"
+    },
+    {
+      "slug": "16-mcpxie-yi-ji-cheng",
+      "title": "MCP协议集成",
+      "file": "16-mcpxie-yi-ji-cheng.md",
+      "section": "深度探索",
+      "level": "Advanced"
+    },
+    {
+      "slug": "17-mcpke-hu-duan-shi-xian",
+      "title": "MCP客户端实现",
+      "file": "17-mcpke-hu-duan-shi-xian.md",
+      "section": "深度探索",
+      "group": "MCP集成",
+      "level": "Advanced"
+    },
+    {
+      "slug": "18-mcpfu-wu-guan-li-yu-ren-zheng",
+      "title": "MCP服务管理与认证",
+      "file": "18-mcpfu-wu-guan-li-yu-ren-zheng.md",
+      "section": "深度探索",
+      "group": "MCP集成",
+      "level": "Advanced"
+    },
+    {
+      "slug": "19-quan-xian-yu-an-quan-xi-tong",
+      "title": "权限与安全系统",
+      "file": "19-quan-xian-yu-an-quan-xi-tong.md",
+      "section": "深度探索",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "20-quan-xian-fen-lei-qi",
+      "title": "权限分类器",
+      "file": "20-quan-xian-fen-lei-qi.md",
+      "section": "深度探索",
+      "group": "权限系统",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "21-quan-xian-gui-ze-yu-yan-zheng",
+      "title": "权限规则与验证",
+      "file": "21-quan-xian-gui-ze-yu-yan-zheng.md",
+      "section": "深度探索",
+      "group": "权限系统",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "22-apiyu-yin-dao-fu-wu",
+      "title": "API与引导服务",
+      "file": "22-apiyu-yin-dao-fu-wu.md",
+      "section": "深度探索",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "23-qiao-jie-yu-yuan-cheng-tong-xin",
+      "title": "桥接与远程通信",
+      "file": "23-qiao-jie-yu-yuan-cheng-tong-xin.md",
+      "section": "深度探索",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "24-uizu-jian-xi-tong",
+      "title": "UI组件系统",
+      "file": "24-uizu-jian-xi-tong.md",
+      "section": "深度探索",
+      "level": "Intermediate"
+    }
+  ]
+}
